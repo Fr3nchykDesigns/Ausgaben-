@@ -1,4 +1,4 @@
-# Meine Ausgaben
+# Cyra
 
 Haushaltsbuch als Web-App fürs iPhone. Die Einträge bleiben auf dem Gerät und werden nirgends hochgeladen.
 
